@@ -98,6 +98,16 @@ MySQL
 
     mvn "-Dspring-boot.run.profiles=dev" spring-boot:run
 
+## **Run Unit Tests**
+**Terminal:**
+    
+    mvn test
+
+**HTML Report:**
+**Terminal:**
+
+    mvn surefire-report:report
+
 ## **API Documentation**
 
 You can check full API Postman documentation in the follow link [here](https://documenter.getpostman.com/view/21831129/2sBXVeGYPs).
